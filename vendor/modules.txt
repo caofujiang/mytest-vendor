@@ -1,0 +1,11 @@
+# github.com/caofujiang/testvendor v0.0.0-00010101000000-000000000000 => /tmp/testvendor
+## explicit; go 1.25.4
+github.com/caofujiang/testvendor
+# github.com/google/uuid v1.6.0
+## explicit
+github.com/google/uuid
+# myprivaterepo.com/myorg/mypackage v1.0.0 => ./local/myprivaterepo.com/myorg/mypackage
+## explicit; go 1.25.4
+myprivaterepo.com/myorg/mypackage
+# myprivaterepo.com/myorg/mypackage => ./local/myprivaterepo.com/myorg/mypackage
+# github.com/caofujiang/testvendor => /tmp/testvendor
